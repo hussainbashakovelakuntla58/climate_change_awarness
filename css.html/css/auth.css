@@ -1,0 +1,86 @@
+.auth-container {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #FFF8E7, #FFE4B5);
+}
+
+.auth-box {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    max-width: 450px;
+    width: 100%;
+    border-top: 5px solid #FFD700;
+}
+
+.auth-box h2 {
+    color: #8B0000;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.auth-box p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-group:focus-within {
+    border-color: #DC143C;
+}
+
+.input-group i {
+    color: #DC143C;
+    margin-right: 0.5rem;
+}
+
+.input-group input {
+    border: none;
+    flex: 1;
+    padding: 0.5rem;
+    font-size: 1rem;
+    outline: none;
+}
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+}
+
+.auth-options a {
+    color: #DC143C;
+    text-decoration: none;
+}
+
+.auth-link {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.auth-link a {
+    color: #DC143C;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-box .btn-primary {
+    width: 100%;
+    margin-top: 0.5rem;
+}
